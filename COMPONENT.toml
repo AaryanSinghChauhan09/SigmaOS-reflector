@@ -1,0 +1,30 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-reflector"
+kind = "system_service"
+version = "1.0.0"
+format = "source"
+id = "sigmaos-reflector"
+license = "GPL-3.0-or-later"
+description = "Mirror reflector service for SigmaOS with latency-based mirror ranking"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["mirror_management", "network_optimization"]
+depends_on = ["sigmaos-pacman"]
+
+[maturity]
+status = "Stable"
+test_evidence = "Manual testing of mirror ranking and update"
+next_milestone = "Add geoIP-based mirror selection"
+
+[capabilities]
+contract_version = "1.0.0"
+principles = ["DRY", "KISS", "SOLID"]
