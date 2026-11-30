@@ -36,7 +36,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     match args[1].as_str() {
         "update" => {
             println!("Updating mirror list...");
-            println!("Protocol: {}, Sort: {}, Keep: {}", mgr.config.protocol, mgr.config.sort_by, mgr.config.keep);
+            println!(
+                "Protocol: {}, Sort: {}, Keep: {}",
+                mgr.config.protocol, mgr.config.sort_by, mgr.config.keep
+            );
             if let Some(c) = &mgr.config.country {
                 println!("Country: {}", c);
             }

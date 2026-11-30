@@ -105,7 +105,13 @@ impl ReflectorManager {
             }
         }
 
-        Ok(Self { config, mirrors, last_update, mirrorlist_path, state_path })
+        Ok(Self {
+            config,
+            mirrors,
+            last_update,
+            mirrorlist_path,
+            state_path,
+        })
     }
 
     /// Persists state to disk.
@@ -146,7 +152,11 @@ impl ReflectorManager {
     /// Lists all mirrors sorted by score.
     pub fn list_mirrors(&self) -> Vec<&Mirror> {
         let mut list: Vec<_> = self.mirrors.values().collect();
-        list.sort_by(|a, b| a.score.partial_cmp(&b.score).unwrap_or(std::cmp::Ordering::Equal));
+        list.sort_by(|a, b| {
+            a.score
+                .partial_cmp(&b.score)
+                .unwrap_or(std::cmp::Ordering::Equal)
+        });
         list
     }
 
