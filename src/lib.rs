@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS reflector — mirror reflector service.
 //!
 //! Automatically finds and ranks the fastest mirrors based on
