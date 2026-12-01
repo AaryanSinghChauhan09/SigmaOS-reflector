@@ -4,7 +4,7 @@ Mirror reflector service for SigmaOS with latency-based mirror ranking.
 
 ## Purpose
 
-Automatically finds and ranks the fastest Arch Linux mirrors based on latency and throughput. Inspired by the `reflector` tool used in Arch Linux and Omarchy, this component provides:
+Automatically finds and ranks the fastest Arch Linux mirrors based on latency and throughput. Inspired by the `reflector` tool used in Arch Linux and SigmaOS, this component provides:
 
 - Automatic mirror discovery and ranking
 - GeoIP-based mirror selection
