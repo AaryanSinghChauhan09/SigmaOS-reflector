@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-use sigmaos_reflector::{Mirror, ReflectorConfig, ReflectorManager};
+use sigmaos_reflector::{Mirror, ReflectorManager};
 use std::path::PathBuf;
 use std::process;
 
