@@ -1,6 +1,6 @@
 ---
 name: sigmaos-reflector-maintenance
-description: Maintain SigmaOS-reflector (sigmaos): Mirror reflector service for SigmaOS with latency-based mirror ranking
+description: "Maintain SigmaOS-reflector (sigmaos): Mirror reflector service for SigmaOS with latency-based mirror ranking"
 ---
 
 # SigmaOS-reflector Maintenance & Parity Skill
