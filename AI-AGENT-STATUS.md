@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-reflector
 - **Description:** Mirror reflector service for SigmaOS with latency-based mirror ranking
-- **Implementation:** Rust crate — 2 source file(s), ~417 LOC
+- **Implementation:** Rust — 2 source file(s), ~417 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
