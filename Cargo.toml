@@ -3,7 +3,7 @@ name = "sigmaos_reflector"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: mirror reflector service"
+description = "Mirror reflector service for SigmaOS with latency-based mirror ranking"
 
 [lib]
 name = "sigmaos_reflector"
