@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  mirror_management  network_optimization
+- Provides:  `mirror_management`, `network_optimization`
 - Depends on:  sigmaos-pacman
 - Interconnect hook: `tools-sigmaos.sh`
 
