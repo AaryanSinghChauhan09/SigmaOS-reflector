@@ -6,7 +6,7 @@ Mirror reflector service for SigmaOS with latency-based mirror ranking
 
 SigmaOS-reflector is a SigmaOS component. **Kind:** system_service · **Category:** sigmaos
 
-**Provides:** `mirror_management` `network_optimization`
+**Provides:** `mirror_management`, `network_optimization`
 
 **Depends on:** `sigmaos-pacman`
 
