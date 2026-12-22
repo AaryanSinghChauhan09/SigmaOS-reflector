@@ -18,8 +18,7 @@ docs = "github-wiki"
 
 [contract]
 provides = ["mirror_management", "network_optimization"]
-depends_on = ["sigmaos-pacman"]
-
+depends_on = ["SigmaOS-pacman"]
 [maturity]
 status = "Stable"
 test_evidence = "Manual testing of mirror ranking and update"
