@@ -5,7 +5,7 @@
 [component]
 name = "sigmaos-reflector"
 kind = "system_service"
-version = "1.0.0"
+version = "0.1.0"
 format = "source"
 id = "sigmaos-reflector"
 license = "GPL-3.0-or-later"
