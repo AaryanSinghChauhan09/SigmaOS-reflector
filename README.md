@@ -61,6 +61,12 @@ keep=5
 update_interval=24
 ```
 
+## What's next
+
+- Declared next milestone: Add geoIP-based mirror selection
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman) — Package manager
