@@ -8,6 +8,7 @@ kind = "system_service"
 version = "0.1.0"
 format = "source"
 id = "sigmaos-reflector"
+language = "rust"
 license = "GPL-3.0-or-later"
 description = "Mirror reflector service for SigmaOS with latency-based mirror ranking"
 
