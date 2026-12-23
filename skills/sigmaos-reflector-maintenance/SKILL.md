@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-reflector` code, tests, manifests, or
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | "mirror_management", "network_optimization" |
-| **Depends on** | "sigmaos-pacman" |
+| **Depends on** | "SigmaOS-pacman" |
 
 ## 2. Current Status
 
